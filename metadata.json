@@ -1,0 +1,6 @@
+{
+  "name": "Reality Homes",
+  "description": "Premium Luxury Real Estate Website with AI property recommendations, interactive listings, virtual tour simulations, and custom property comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
