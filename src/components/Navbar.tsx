@@ -74,7 +74,7 @@ export default function Navbar({
           <div className={`w-12 h-12 p-1.5 flex items-center justify-center transition-all duration-300 group-hover:scale-105 rounded-full ${
             scrolled ? (darkMode ? 'bg-black/40 border border-white/10' : 'bg-white border border-black/5 shadow-md') : 'bg-white/90 shadow-lg'
           }`}>
-            <img src={logoBase64} alt="Reality Homes Logo" className="w-full h-full object-contain" />
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx7-mN2a2YBcioS6_HbpMqZN_HoE_NIGMDeD_T67jZvg&s=10" alt="Reality Homes Logo" className="w-full h-full object-contain" />
           </div>
           <div className="flex flex-col text-left">
             <span className={`text-lg font-serif tracking-[0.1em] uppercase leading-none transition-colors duration-300 ${
